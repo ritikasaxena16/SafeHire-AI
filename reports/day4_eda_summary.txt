@@ -1,0 +1,5 @@
+Day 4 EDA completed successfully.
+fraudulent
+0    17014
+1      866
+Name: count, dtype: int64
